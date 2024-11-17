@@ -1,1 +1,5 @@
-Welcome to the Pedals wiki!
+# Audio Theory
+
+## Getting Started
+
+
